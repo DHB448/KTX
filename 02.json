@@ -1,1 +1,99 @@
-
+{
+  "sites": [
+    {
+      "key": "banri",
+      "name": "半日4K",
+      "type": 0,
+      "api": "https://api.ffzyapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "maxW": 1920.0,
+      "tier": "1080p"
+    },
+    {
+      "key": "s360",
+      "name": "360资源",
+      "type": 0,
+      "api": "https://360zy.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "maxW": 1920.0,
+      "tier": "1080p"
+    },
+    {
+      "key": "jujuan",
+      "name": "剧圈4K",
+      "type": 0,
+      "api": "sp:App99",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "lanying",
+      "name": "蓝鹰4K",
+      "type": 0,
+      "api": "sp:AppQi",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "{\"url\":\"http://103.217.190.91:5566\",\"dataKey\":\"hagYExMdMkeWfemK\",\"dataIv\":\"hagYExMdMkeWfemK\",\"init\":\"initV122\",\"ua\":\"okhttp/3.10.0\"}",
+      "jar": "https://lz.qaiu.top/parser?url=https://souluoshou.lanzouc.com/ijHi64f1682h;md5;afdc4c6a9d641217e6f832abed9fbc3f"
+    },
+    {
+      "key": "lanniao",
+      "name": "蓝鸟4K",
+      "type": 0,
+      "api": "sp:AppQi",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "{\"site\":\"https://lanyingjisu.oss-cn-wuhan-lr.aliyuncs.com/lyjszx.txt\",\"dataKey\":\"oW5UxZ5kWVr1DI69\",\"dataIv\":\"oW5UxZ5kWVr1DI69\",\"init\":\"initV122\",\"ua\":\"okhttp/3.10.0\"}",
+      "jar": "https://lz.qaiu.top/parser?url=https://souluoshou.lanzouc.com/ijHi64f1682h;md5;afdc4c6a9d641217e6f832abed9fbc3f"
+    },
+    {
+      "key": "guangsu",
+      "name": "光速资源",
+      "type": 0,
+      "api": "https://api.guangsuapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "maxW": 0,
+      "tier": "未知"
+    },
+    {
+      "key": "huy",
+      "name": "虎牙资源",
+      "type": 0,
+      "api": "https://www.huyaapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "jinying",
+      "name": "金鹰资源",
+      "type": 0,
+      "api": "https://jyzyapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "hh",
+      "name": "HH资源",
+      "type": 0,
+      "api": "https://hhzyapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "maxW": 0,
+      "tier": "未知"
+    }
+  ],
+  "lives": [],
+  "updateTime": "2026-12-12 20:03:54"
+}
