@@ -1,99 +1,141 @@
 {
-  "sites": [
+  "updateTime": "2026-12-12 20:00:23",
+  "listed": 9,
+  "total": 12,
+  "alive": 9,
+  "dead": 3,
+  "detail": [
     {
-      "key": "banri",
-      "name": "半日4K",
-      "type": 0,
-      "api": "https://api.ffzyapi.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "maxW": 1920.0,
-      "tier": "1080p"
-    },
-    {
-      "key": "s360",
-      "name": "360资源",
-      "type": 0,
-      "api": "https://360zy.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "maxW": 1920.0,
-      "tier": "1080p"
-    },
-    {
-      "key": "jujuan",
       "name": "剧圈4K",
-      "type": 0,
       "api": "sp:App99",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
+      "ok": true,
+      "ms": 0,
+      "total": 0,
+      "last": "",
+      "note": "内置爬虫，免探测",
+      "playable": true,
+      "playNote": "内置爬虫，免校验"
     },
     {
-      "key": "lanying",
       "name": "蓝鹰4K",
-      "type": 0,
       "api": "sp:AppQi",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "{\"url\":\"http://103.217.190.91:5566\",\"dataKey\":\"hagYExMdMkeWfemK\",\"dataIv\":\"hagYExMdMkeWfemK\",\"init\":\"initV122\",\"ua\":\"okhttp/3.10.0\"}",
-      "jar": "https://lz.qaiu.top/parser?url=https://souluoshou.lanzouc.com/ijHi64f1682h;md5;afdc4c6a9d641217e6f832abed9fbc3f"
+      "ok": true,
+      "ms": 0,
+      "total": 0,
+      "last": "",
+      "note": "内置爬虫，免探测",
+      "playable": true,
+      "playNote": "内置爬虫，免校验"
     },
     {
-      "key": "lanniao",
       "name": "蓝鸟4K",
-      "type": 0,
       "api": "sp:AppQi",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "{\"site\":\"https://lanyingjisu.oss-cn-wuhan-lr.aliyuncs.com/lyjszx.txt\",\"dataKey\":\"oW5UxZ5kWVr1DI69\",\"dataIv\":\"oW5UxZ5kWVr1DI69\",\"init\":\"initV122\",\"ua\":\"okhttp/3.10.0\"}",
-      "jar": "https://lz.qaiu.top/parser?url=https://souluoshou.lanzouc.com/ijHi64f1682h;md5;afdc4c6a9d641217e6f832abed9fbc3f"
+      "ok": true,
+      "ms": 0,
+      "total": 0,
+      "last": "",
+      "note": "内置爬虫，免探测",
+      "playable": true,
+      "playNote": "内置爬虫，免校验"
     },
     {
-      "key": "guangsu",
-      "name": "光速资源",
-      "type": 0,
-      "api": "https://api.guangsuapi.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "maxW": 0,
-      "tier": "未知"
+      "name": "360资源",
+      "api": "https://360zy.com/api.php/provide/vod/",
+      "ok": true,
+      "ms": 435,
+      "total": 76971,
+      "last": "2026-12-12 19:09:55",
+      "note": "HTTP 200 / 5962B",
+      "playable": true,
+      "playNote": "分片 OK 256 KB"
     },
     {
-      "key": "huy",
-      "name": "虎牙资源",
-      "type": 0,
-      "api": "https://www.huyaapi.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
+      "name": "半日4K",
+      "api": "https://api.ffzyapi.com/api.php/provide/vod/",
+      "ok": true,
+      "ms": 849,
+      "total": 99553,
+      "last": "2026-12-12 19:52:08",
+      "note": "HTTP 200 / 5299B",
+      "playable": true,
+      "playNote": "分片 OK 256 KB"
     },
     {
-      "key": "jinying",
       "name": "金鹰资源",
-      "type": 0,
       "api": "https://jyzyapi.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
+      "ok": true,
+      "ms": 1251,
+      "total": 120775,
+      "last": "2026-12-12 19:56:03",
+      "note": "HTTP 200 / 6433B",
+      "playable": true,
+      "playNote": "分片 OK 256 KB"
     },
     {
-      "key": "hh",
+      "name": "光速资源",
+      "api": "https://api.guangsuapi.com/api.php/provide/vod/",
+      "ok": true,
+      "ms": 2192,
+      "total": 120790,
+      "last": "2026-12-12 19:56:04",
+      "note": "HTTP 200 / 6272B",
+      "playable": true,
+      "playNote": "分片 OK 256 KB"
+    },
+    {
+      "name": "虎牙资源",
+      "api": "https://www.huyaapi.com/api.php/provide/vod/",
+      "ok": true,
+      "ms": 2407,
+      "total": 119704,
+      "last": "2026-12-12 20:00:01",
+      "note": "HTTP 200 / 5807B",
+      "playable": true,
+      "playNote": "分片 OK 256 KB"
+    },
+    {
       "name": "HH资源",
-      "type": 0,
       "api": "https://hhzyapi.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "maxW": 0,
-      "tier": "未知"
+      "ok": true,
+      "ms": 4784,
+      "total": 119880,
+      "last": "2026-12-12 19:54:02",
+      "note": "HTTP 200 / 6078B",
+      "playable": true,
+      "playNote": "分片 OK 256 KB"
+    },
+    {
+      "name": "量子4K",
+      "api": "https://lzizy1.com/api.php/provide/vod/",
+      "ok": false,
+      "ms": 24867,
+      "total": 0,
+      "last": "",
+      "note": "The request was canceled due to the configured HttpClient.Timeout of 12 seconds elapsing.",
+      "playable": null,
+      "playNote": null
+    },
+    {
+      "name": "百度资源",
+      "api": "https://api.apibdzy.com/api.php/provide/vod/",
+      "ok": false,
+      "ms": 18836,
+      "total": 0,
+      "last": "",
+      "note": "The request was canceled due to the configured HttpClient.Timeout of 9 seconds elapsing.",
+      "playable": null,
+      "playNote": null
+    },
+    {
+      "name": "极速资源",
+      "api": "https://jszyapi.com/api.php/provide/vod/",
+      "ok": false,
+      "ms": 18844,
+      "total": 0,
+      "last": "",
+      "note": "The request was canceled due to the configured HttpClient.Timeout of 9 seconds elapsing.",
+      "playable": null,
+      "playNote": null
     }
-  ],
-  "lives": [],
-  "updateTime": "2026-12-12 20:03:54"
+  ]
 }
